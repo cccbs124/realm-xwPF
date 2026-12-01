@@ -7,7 +7,7 @@ INSTALL_DIR="/usr/local/bin"
 LIB_DIR="$INSTALL_DIR/lib"
 SHORTCUT_PATH="/usr/local/bin/pf"
 
-REPO_RAW_URL="https://raw.githubusercontent.com/zywe03/realm-xwPF/main"
+REPO_RAW_URL="https://raw.githubusercontent.com/cccbs124/realm-xwPF/main"
 
 # 模块列表（加载顺序）
 LIB_FILES=("core.sh" "rules.sh" "server.sh" "realm.sh" "ui.sh")
